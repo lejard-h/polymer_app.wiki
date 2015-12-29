@@ -1,7 +1,5 @@
 #PolymerBehavior
 
-#PolymerElement
-
 ## Generation
 
 ```polymer_app new behavior foo```
