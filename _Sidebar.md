@@ -1,6 +1,6 @@
-# Documentation
-* Polymer element
-* Polymer behavior
-* Route
-* Service
-* Model
+## [Documentation](https://github.com/lejard-h/polymer_app/wiki)
+* [Polymer element](https://github.com/lejard-h/polymer_app/wiki/PolymerElement)
+* [Polymer behavior](https://github.com/lejard-h/polymer_app/wiki/PolymerBehavior)
+* [Route](https://github.com/lejard-h/polymer_app/wiki/Route)
+* [Service](https://github.com/lejard-h/polymer_app/wiki/Service)
+* [Model](https://github.com/lejard-h/polymer_app/wiki/Model)
