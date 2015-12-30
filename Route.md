@@ -13,34 +13,35 @@
 
 ## Usage
 
-```polymer_app``` use the package [polymer_app_router](https://github.com/lejard-h/polymer_app_router).
+To create a Route Element manually, you need to use the behavior ```PolymerAppRouteBehavior``` and annotate the class with ```@PolymerRoute```.
 
-### Example 1
-To use your ```foo_route``` you need to include it inside a ```polymer_app_router``` element.
+    @PolymerRoute("Home", "/home")
+    @PolymerRegister('home-route')
+    class HomeRoute extends PolymerElement with PolymerAppRouteBehavior {
+      enter(RouteEnterEvent event, [Map params]) {}
+    }
 
-    <polymer-app-router>
-        <foo-route name="Foo" path="/foo"></foo-route>
-    </polymer-app-router>
+The route is automatically include in the ```root-element``` with the ```PolymerRouterBehavior``` class.
 
-### Example 2
-But there is a cleaner way (temporally).
-If you create your app with ```polymer_app new app my_app``` command.
-You can integrate it inside the ```root_element```.
+```polymer_app``` use the package [polymer_app_router](https://github.com/lejard-h/polymer_app_router);
 
-#### root_element.dart
+### Navigate
 
-     List<Page> _pages = [
-         ...
-         new Page('Foo', '/foo', document.createElement('foo-route') as PolymerAppRouteBehavior)
-         ...
-     ];
+    import 'package:polymer_app_router/polymer_app_router.dart' show PolymerRouter;
 
-The route is automatically integrate to the ```polymer_app_router``` element in the ```root_element```.
+    PolymerRouter.goToDefault(
+      {Map parameters,
+      Route startingFrom,
+      bool replace: false,
+      Map queryParameters,
+      bool forceReload: false})
 
-    <polymer-app-router pages="{{pages}}">
-    </polymer-app-router>
+    PolymerRouter.goToDefault(
+       {Map parameters,
+       Route startingFrom,
+       bool replace: false,
+       Map queryParameters,
+       bool forceReload: false})
 
-## TODO
-* Replace ```new Page('Foo', '/foo', document.createElement('foo-route') as PolymerAppRouteBehavior)``` way by a ```@Route('Foo', '/foo')``` annotation on the ```foo_route``` element.
 
 See [Polymer Dart Documentations](https://github.com/dart-lang/polymer-dart/wiki) for more infos.
