@@ -2,9 +2,9 @@
 
 ## Generation
 
-```polymer_app new element my-element```
+```polymer_app new_element --name=my-element```
 
-```polymer_app new element my-element -o ./my_lib```
+```polymer_app new_element --name=my-element --outputFolderPath=./my_lib```
 
 #### 3 files
 * my_element/my_element.dart file for your logic.
