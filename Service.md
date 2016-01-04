@@ -17,7 +17,4 @@ A service work as a Singleton you can directly use in you [element](https://gith
 ### HttpService
 Implement all http method ```GET,PUT,POST,DELETE,OPTIONS```
 
-#### TODO
-* Auto deserialisation/serialisation of PolymerModel when possible.
-
 See [Polymer Dart Documentations](https://github.com/dart-lang/polymer-dart/wiki) for more infos.
