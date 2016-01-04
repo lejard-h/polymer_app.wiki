@@ -1,18 +1,13 @@
 #Model
 
-A Model extend ```PolymerModel``` class to implement ```fromMap, toMap, fromJson, toJson``` methods.
-```PolymerModel``` extend ```JsProxy``` so you can use ```@reflectable```.
+A Model extend ```PolymerModel```
+```PolymerModel``` extend ```JsProxy``` with ``Serialize`` so you can use ```@reflectable``` and serialize/deserialize the object with ```Serializer```.
 
 ## Generation
 
-```polymer_app new model foo```
-
-```polymer_app new model foo -o ./my_lib```
+```polymer_app new_model --name=foo```
 
 #### 1 file
 * foo_model.dart file for your logic.
-
-## TODO
-* Auto deserialisation/serialisation by using package like [dson](https://pub.dartlang.org/packages/dson) or [redstone_mapper](https://pub.dartlang.org/packages/redstone_mapper)
 
 See [Polymer Dart Documentations](https://github.com/dart-lang/polymer-dart/wiki) for more infos.
