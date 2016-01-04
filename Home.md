@@ -6,9 +6,8 @@
 ```pub global activate polymer_app```
 
 ### First Application
-    polymer_app new app my_app -m
-    pub get
-    pub serve
+    polymer_app new_application --name=awesome_app --outputFolderPath=./awesome_app
+    > serve
 
 ### Architecture
 
