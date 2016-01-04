@@ -2,9 +2,8 @@
 
 ## Generation
 
-```polymer_app new behavior foo```
+```polymer_app new_behavior --name=foo```
 
-```polymer_app new behavior foo -o ./my_lib```
 
 #### 1 file
 * foo_behavior.dart file for your logic.
