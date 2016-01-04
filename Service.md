@@ -6,9 +6,8 @@ A service work as a Singleton you can directly use in you [element](https://gith
 
 ## Generation
 
-```polymer_app new service foo```
+```polymer_app new_service --name=foo```
 
-```polymer_app new service foo -o ./my_lib```
 
 #### 1 file
 * foo_service.dart file for your logic.
