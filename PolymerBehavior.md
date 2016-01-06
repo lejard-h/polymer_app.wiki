@@ -2,7 +2,7 @@
 
 ## Generation
 
-```polymer_app new_behavior --name=foo```
+```polymer_app new_behavior foo```
 
 
 #### 1 file
