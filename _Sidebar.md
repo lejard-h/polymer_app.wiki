@@ -4,3 +4,4 @@
 * [Route](https://github.com/lejard-h/polymer_app/wiki/Route)
 * [Service](https://github.com/lejard-h/polymer_app/wiki/Service)
 * [Model](https://github.com/lejard-h/polymer_app/wiki/Model)
+* [Serializer](https://github.com/lejard-h/polymer_app/wiki/Serializer)
