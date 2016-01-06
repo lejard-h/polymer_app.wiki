@@ -2,7 +2,7 @@
 
 ## Generation
 
-```polymer_app new_route --name=foo --path=/foo```
+```polymer_app new_route foo /foo```
 
 #### 3 files
 * foo_route/foo_route.dart file for your logic.
