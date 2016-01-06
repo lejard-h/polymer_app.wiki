@@ -6,7 +6,7 @@ A service work as a Singleton you can directly use in you [element](https://gith
 
 ## Generation
 
-```polymer_app new_service --name=foo```
+```polymer_app new_service foo```
 
 
 #### 1 file
