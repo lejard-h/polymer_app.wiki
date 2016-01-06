@@ -6,8 +6,8 @@
 ```pub global activate polymer_app```
 
 ### First Application
-    polymer_app new_application --name=awesome_app --outputFolderPath=./awesome_app
-    > serve
+    polymer_app new_application awesome_app
+    cd awesome_app ; pub get ; pub serve
 
 ### Architecture
 
@@ -23,6 +23,7 @@
         | - root_element.dart
         | - root_element.html
         | - root_element.css
+        | - theme.html (polymer theme of your application)
     | - routes/
       | - routes.dart (export all you generated route)
       | - home_route/ 
