@@ -5,7 +5,7 @@ A Model extend ```PolymerModel```
 
 ## Generation
 
-```polymer_app new_model --name=foo```
+```polymer_app new_model foo```
 
 #### 1 file
 * foo_model.dart file for your logic.
