@@ -1,8 +1,27 @@
 #Service
 
-A service work as a Singleton you can directly use in you [element](https://github.com/lejard-h/polymer_app/wiki/PolymerElement), [behavior](https://github.com/lejard-h/polymer_app/wiki/PolymerBehavior), or other service.
+The service is instantiate once when you load your app.
+You can access to the service with his name.
 
-    FooService service = new FooService();
+##Example
+```
+@serializable
+@service
+class AuthService extends PolymerService {
+    @observable String foo = "bar"
+
+    ///call at the service instantiation
+    init(){}
+}
+...
+AuthService auth_service = PolymerService.getService("auth");
+```
+
+A service extend PolymerService extend PolymerModel so you can use your service as a model direclty in the DOM
+
+```
+<span>{{auth_service.foo}}</span>
+```
 
 ## Generation
 
@@ -16,5 +35,7 @@ A service work as a Singleton you can directly use in you [element](https://gith
 
 ### HttpService
 Implement all http method ```GET,PUT,POST,DELETE,OPTIONS```
+
+```PolymerService.getService("http"); ```
 
 See [Polymer Dart Documentations](https://github.com/dart-lang/polymer-dart/wiki) for more infos.
