@@ -1,7 +1,7 @@
 #Model
 
 A Model extend ```PolymerModel```
-```PolymerModel``` extend ```JsProxy``` with ``Serialize`` so you can use ```@reflectable``` and serialize/deserialize the object with ```Serializer```.
+```PolymerModel``` extend ```JsProxy``` and use ```Observable``` from ```polymer_autonotify``` so you can use ```@observable``` ```@reflectable``` and serialize/deserialize the object with ```Serializer```.
 
 ## Generation
 
