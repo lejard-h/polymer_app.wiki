@@ -2,7 +2,7 @@
 
 ## Generation
 
-```polymer_app new_route foo /foo```
+```polymer_app new_route foo /foo isDefault```
 
 #### 3 files
 * foo_route/foo_route.dart file for your logic.
@@ -13,7 +13,7 @@
 
 To create a Route Element manually, you need to use the behavior ```PolymerAppRouteBehavior``` and annotate the class with ```@PolymerRoute```.
 
-    @PolymerRoute("Home", "/home")
+    @PolymerRoute("Home", "/home", isDefault: true)
     @PolymerRegister('home-route')
     class HomeRoute extends PolymerElement with PolymerAppRouteBehavior {
       enter(RouteEnterEvent event, [Map params]) {}
